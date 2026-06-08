@@ -1,0 +1,34 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "kgentic",
+  "description": "The kgentic plugin ecosystem for Claude Code — governance, documentation lifecycle, and development pipelines for AI coding agents.",
+  "owner": {
+    "name": "kgentic",
+    "email": "support@kgentic.ai"
+  },
+  "plugins": [
+    {
+      "name": "policy",
+      "description": "Policy enforcement engine for Claude Code — hook-based rule evaluation, approval tracking, and MCP tools. Like ESLint for AI agent behaviour.",
+      "author": {
+        "name": "kgentic",
+        "email": "support@kgentic.ai"
+      },
+      "category": "development",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/kgentic/policies.git",
+        "path": "packages/plugin-claude",
+        "ref": "main"
+      },
+      "homepage": "https://github.com/kgentic/policies",
+      "keywords": [
+        "policy",
+        "guardrails",
+        "governance",
+        "hooks",
+        "enforcement"
+      ]
+    }
+  ]
+}
